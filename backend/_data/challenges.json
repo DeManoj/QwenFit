@@ -1,0 +1,29 @@
+[
+  {
+    "title": "30-Day Plank Challenge",
+    "description": "Hold a plank for an increasing amount of time each day for 30 days",
+    "participants": 247,
+    "progress": 65,
+    "duration": "30 days",
+    "difficulty": "intermediate",
+    "image": "https://placehold.co/300x200/4f46e5/ffffff?text=Plank+Challenge"
+  },
+  {
+    "title": "10K Steps Daily",
+    "description": "Walk or run 10,000 steps every day for a month",
+    "participants": 1563,
+    "progress": 82,
+    "duration": "Ongoing",
+    "difficulty": "beginner",
+    "image": "https://placehold.co/300x200/059669/ffffff?text=Step+Challenge"
+  },
+  {
+    "title": "Weight Loss Journey",
+    "description": "Lose 10 pounds in 90 days with exercise and diet",
+    "participants": 892,
+    "progress": 43,
+    "duration": "90 days",
+    "difficulty": "advanced",
+    "image": "https://placehold.co/300x200/dc2626/ffffff?text=Weight+Loss"
+  }
+]

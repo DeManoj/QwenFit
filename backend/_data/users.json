@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Alex Johnson",
+    "email": "alex@example.com",
+    "password": "123456",
+    "avatar": "https://placehold.co/100x100",
+    "tier": "premium",
+    "streak": 12,
+    "level": 8,
+    "experience": 2450
+  },
+  {
+    "name": "Sarah Miller",
+    "email": "sarah@example.com",
+    "password": "123456",
+    "avatar": "https://placehold.co/100x100",
+    "tier": "standard",
+    "streak": 5,
+    "level": 3,
+    "experience": 850
+  },
+  {
+    "name": "Mike Wilson",
+    "email": "mike@example.com",
+    "password": "123456",
+    "avatar": "https://placehold.co/100x100",
+    "tier": "basic",
+    "streak": 2,
+    "level": 1,
+    "experience": 120
+  }
+]

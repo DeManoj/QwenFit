@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Bench Press",
+    "category": "Chest",
+    "difficulty": "intermediate",
+    "sets": 4,
+    "reps": 12,
+    "completed": true
+  },
+  {
+    "name": "Squats",
+    "category": "Legs",
+    "difficulty": "advanced",
+    "sets": 5,
+    "reps": 10,
+    "completed": false
+  },
+  {
+    "name": "Deadlift",
+    "category": "Back",
+    "difficulty": "advanced",
+    "sets": 4,
+    "reps": 8,
+    "completed": false
+  },
+  {
+    "name": "Pull Ups",
+    "category": "Back",
+    "difficulty": "intermediate",
+    "sets": 3,
+    "reps": 15,
+    "completed": true
+  },
+  {
+    "name": "Shoulder Press",
+    "category": "Shoulders",
+    "difficulty": "beginner",
+    "sets": 3,
+    "reps": 12,
+    "completed": false
+  },
+  {
+    "name": "Bicep Curls",
+    "category": "Arms",
+    "difficulty": "beginner",
+    "sets": 4,
+    "reps": 15,
+    "completed": true
+  }
+]

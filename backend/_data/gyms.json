@@ -1,0 +1,57 @@
+[
+  {
+    "name": "FitZone Premium",
+    "address": "123 Fitness Ave, Downtown",
+    "distance": "0.3 miles",
+    "rating": 4.8,
+    "members": "2.4K",
+    "tier": "premium",
+    "image": "https://placehold.co/400x250/4f46e5/ffffff?text=FitZone+Premium",
+    "facilities": ["24/7 Access", "Personal Training", "Pool", "Sauna"],
+    "price": "$89/month"
+  },
+  {
+    "name": "Iron Gym",
+    "address": "456 Strength St, Midtown",
+    "distance": "0.8 miles",
+    "rating": 4.5,
+    "members": "1.8K",
+    "tier": "premium",
+    "image": "https://placehold.co/400x250/059669/ffffff?text=Iron+Gym",
+    "facilities": ["Olympic Lifting", "CrossFit", "Classes", "Locker Rooms"],
+    "price": "$79/month"
+  },
+  {
+    "name": "Active Life",
+    "address": "789 Wellness Blvd, Uptown",
+    "distance": "1.2 miles",
+    "rating": 4.3,
+    "members": "3.2K",
+    "tier": "standard",
+    "image": "https://placehold.co/400x250/dc2626/ffffff?text=Active+Life",
+    "facilities": ["Cardio", "Group Classes", "Yoga", "Juice Bar"],
+    "price": "$59/month"
+  },
+  {
+    "name": "Core Fitness",
+    "address": "321 Core Dr, Suburb",
+    "distance": "1.8 miles",
+    "rating": 4.1,
+    "members": "1.5K",
+    "tier": "standard",
+    "image": "https://placehold.co/400x250/7c3aed/ffffff?text=Core+Fitness",
+    "facilities": ["Cardio", "Free Weights", "Classes"],
+    "price": "$49/month"
+  },
+  {
+    "name": "Budget Gym",
+    "address": "654 Economy Rd, Outskirts",
+    "distance": "2.3 miles",
+    "rating": 3.9,
+    "members": "890",
+    "tier": "basic",
+    "image": "https://placehold.co/400x250/ea580c/ffffff?text=Budget+Gym",
+    "facilities": ["Basic Equipment", "24/7 Access"],
+    "price": "$29/month"
+  }
+]
